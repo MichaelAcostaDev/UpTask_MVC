@@ -32,4 +32,4 @@ export function dev() {
 }
 
 export default series(js, css, dev);
-export const buildDir = parallel(js, css, imagenes);
+export const build = series(js, css);
