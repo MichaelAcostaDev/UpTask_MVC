@@ -18,7 +18,7 @@ The application allows users to create projects, manage tasks, track task status
 - 🔒 Password hashing
 - 📧 Email functionality
 - 🗄️ MySQL database integration
-- 📱 Responsive desing
+- 📱 Responsive web design
 
 ## 👾 Technologies
 
